@@ -13,8 +13,19 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "This app needs access to the microphone to talk to the AI agent."
+      }
     },
+    "plugins": [
+      [
+        "expo-av",
+        {
+          "microphonePermission": "This app needs access to the microphone to talk to the AI agent."
+        }
+      ]
+    ],
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
